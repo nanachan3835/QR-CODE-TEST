@@ -1,0 +1,23 @@
+# mainapp.kv
+
+<MenuScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        padding: 50
+        spacing: 20
+
+        Label:
+            text: 'Chọn phương thức quét mã QR'
+            font_size: '24sp'
+            size_hint_y: None
+            height: self.texture_size[1]
+
+        Button:
+            text: 'Quét bằng Camera'
+            font_size: '20sp'
+            on_press: app.root.current = 'scanner' 
+
+        Button:
+            text: 'Tải ảnh lên'
+            font_size: '20sp'
+            on_press: app.open_file_chooser() 
